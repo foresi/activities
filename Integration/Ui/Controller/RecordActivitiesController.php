@@ -6,13 +6,13 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Activities\Infrastructure\Controller;
+namespace Foresi\Activities\Integration\Ui\Controller;
 
 use Foresi\Activities\Application\ActivitiesRefused;
 use Foresi\Activities\Application\ActivityReads;
 use Foresi\Activities\Contract\RecordActivities;
 use Foresi\Activities\Domain\Activity;
-use Foresi\Activities\Infrastructure\Screen\ActivityScreen;
+use Foresi\Activities\Integration\Ui\Screen\ActivityScreen;
 use Foresi\Attachment\Infrastructure\Controller\AttachmentController;
 use Foresi\Shared\Contract\RefusalKind;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;

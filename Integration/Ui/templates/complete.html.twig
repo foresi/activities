@@ -17,7 +17,7 @@
 
 {% block dialog_body %}
     <form method="post" id="activity-complete-form" action="{{ path('app_activity_complete', {id: activity.id}) }}" class="grid gap-4" novalidate data-controller="activity-timing" data-activity-timing-timings-value="{{ timings|json_encode }}" data-activity-complete-form>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Activities\\Infrastructure\\Controller\\ActivityController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Activities\\Integration\\Ui\\Controller\\ActivityController::TOKEN')) }}">
         {% if return %}<input type="hidden" name="return" value="{{ return }}">{% endif %}
         <p class="m-0 text-small text-muted">{{ item.type }} · {{ item.when }}</p>
         <twig:Ui:TextInput type="datetime-local" name="doneAt" id="doneAt" :label="'activities.field.done_at'|trans" :value="values.doneAt" :error="errors.doneAt|default(null)" />

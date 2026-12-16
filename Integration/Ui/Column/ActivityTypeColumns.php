@@ -6,11 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Activities\Infrastructure\Column;
+namespace Foresi\Activities\Integration\Ui\Column;
 
 use Foresi\Activities\Application\View\ActivityTypeLists;
 use Foresi\Activities\Domain\ActivityType;
-use Foresi\Activities\Infrastructure\Screen\ActivityScreen;
+use Foresi\Activities\Integration\Ui\Screen\ActivityScreen;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

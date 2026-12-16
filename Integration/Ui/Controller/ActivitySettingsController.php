@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Activities\Infrastructure\Controller;
+namespace Foresi\Activities\Integration\Ui\Controller;
 
 use Foresi\Activities\Application\ActivitiesAccess;
 use Foresi\Activities\Application\ActivitiesRefused;
@@ -18,14 +18,14 @@ use Foresi\Activities\Application\Api\UpdateActivityTypeInput;
 use Foresi\Activities\Application\View\ActivityTypeLists;
 use Foresi\Activities\Domain\ActivityTiming;
 use Foresi\Activities\Domain\ActivityType;
-use Foresi\Activities\Infrastructure\Column\ActivityTypeColumns;
-use Foresi\Activities\Infrastructure\Screen\ActivityScreen;
+use Foresi\Activities\Integration\Ui\Column\ActivityTypeColumns;
+use Foresi\Activities\Integration\Ui\Screen\ActivityScreen;
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Contract\Operation\Omitted;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\Opens;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ListTable;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
@@ -54,7 +54,7 @@ final class ActivitySettingsController extends AbstractController
         private readonly ActivityScreen $screen,
         private readonly TranslatorInterface $translator,
         private readonly ActivityTypeLists $lists,
-        private readonly ListTable $listTable,
+        private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
     ) {
     }

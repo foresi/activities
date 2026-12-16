@@ -6,10 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Activities\Infrastructure\Navigation;
+namespace Foresi\Activities\Integration\Ui\Navigation;
 
 use Foresi\Activities\Application\ActivitiesAccess;
-use Foresi\Activities\Infrastructure\Controller\ActivitySettingsController;
+use Foresi\Activities\Integration\Ui\Controller\ActivitySettingsController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;
 use Foresi\Ui\Contract\Navigation\NavigationItem;

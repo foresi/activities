@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Activities\Infrastructure\Screen;
+namespace Foresi\Activities\Integration\Ui\Screen;
 
 use Foresi\Activities\Application\ActivitiesRefused;
 use Foresi\Activities\Application\ActivitiesStore;
@@ -17,7 +17,7 @@ use Foresi\Activities\Application\RecordLink;
 use Foresi\Activities\Domain\Activity;
 use Foresi\Activities\Domain\ActivityTiming;
 use Foresi\Activities\Domain\ActivityType;
-use Foresi\Activities\Infrastructure\Controller\ActivityController;
+use Foresi\Activities\Integration\Ui\Controller\ActivityController;
 use Foresi\Attachment\Application\VisibleAttachments;
 use Foresi\Attachment\Domain\Attachment;
 use Foresi\Attachment\Infrastructure\Controller\AttachmentController;

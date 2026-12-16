@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Activities\Infrastructure\Controller;
+namespace Foresi\Activities\Integration\Ui\Controller;
 
 use Foresi\Activities\Application\ActivitiesAccess;
 use Foresi\Activities\Application\ActivitiesRefused;
@@ -20,10 +20,11 @@ use Foresi\Activities\Application\Api\RestoreActivityInput;
 use Foresi\Activities\Application\Api\TrashActivityInput;
 use Foresi\Activities\Application\Api\UpdateActivityInput;
 use Foresi\Activities\Application\RecordLink;
+use Foresi\Activities\Contract\ActivityScreens;
 use Foresi\Activities\Domain\Activity;
 use Foresi\Activities\Domain\ActivityLink;
 use Foresi\Activities\Domain\ActivityTiming;
-use Foresi\Activities\Infrastructure\Screen\ActivityScreen;
+use Foresi\Activities\Integration\Ui\Screen\ActivityScreen;
 use Foresi\Attachment\Application\AttachmentRefused;
 use Foresi\Attachment\Application\AttachmentUpload;
 use Foresi\Attachment\Application\UploadAttachment;
@@ -55,7 +56,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 final class ActivityController extends AbstractController
 {
     public const string TOKEN = 'activities';
-    public const string SHOW_ROUTE = 'app_activity';
+    public const string SHOW_ROUTE = ActivityScreens::ACTIVITY;
     public const string NEW_ROUTE = 'app_activity_new';
     public const string UNDO_FLASH = 'activities_undo';
 

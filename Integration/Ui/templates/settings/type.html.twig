@@ -15,7 +15,7 @@
 
 {% block dialog_body %}
     <form method="post" id="activity-type-form" action="{{ action }}" class="grid gap-4" novalidate data-controller="activity-timing" data-activity-timing-timings-value="{{ timings|map((label, key) => key)|json_encode }}">
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Activities\\Infrastructure\\Controller\\ActivityController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Activities\\Integration\\Ui\\Controller\\ActivityController::TOKEN')) }}">
         <twig:Ui:TextInput name="name" id="name" :label="'activities.settings.field.name'|trans" :placeholder="'activities.settings.field.name_placeholder'|trans" :value="values.name" :error="errors.name|default(null)" maxlength="80" autocomplete="off" required />
         {% if type %}
             <div class="grid gap-1">

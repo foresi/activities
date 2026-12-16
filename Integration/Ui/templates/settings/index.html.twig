@@ -8,7 +8,7 @@
 {% extends '@Ui/layout/app.html.twig' %}
 
 {% set crumbs = [{label: 'nav.group.settings'|trans}, {label: 'activities.settings.title'|trans}] %}
-{% set token = csrf_token(constant('Foresi\\Activities\\Infrastructure\\Controller\\ActivityController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\Activities\\Integration\\Ui\\Controller\\ActivityController::TOKEN')) %}
 
 {% block title %}{{ 'activities.settings.title'|trans }}{% endblock %}
 

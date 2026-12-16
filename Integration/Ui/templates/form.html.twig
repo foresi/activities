@@ -21,7 +21,7 @@
 
 {% block dialog_body %}
     <form method="post" id="activity-form" action="{{ action }}" enctype="multipart/form-data" class="grid gap-4" novalidate data-controller="activity-timing" data-activity-timing-timings-value="{{ timings|json_encode }}" data-activity-form="{{ mode }}">
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Activities\\Infrastructure\\Controller\\ActivityController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Activities\\Integration\\Ui\\Controller\\ActivityController::TOKEN')) }}">
         <input type="hidden" name="mode" value="{{ mode }}">
         {% if return %}<input type="hidden" name="return" value="{{ return }}">{% endif %}
         {% if link %}

@@ -10,7 +10,7 @@
 {% extends '@Ui/layout/record.html.twig' %}
 
 {% set crumbs = [{label: 'activities.record.title'|trans}, {label: activity.subject}] %}
-{% set token = csrf_token(constant('Foresi\\Activities\\Infrastructure\\Controller\\ActivityController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\Activities\\Integration\\Ui\\Controller\\ActivityController::TOKEN')) %}
 {% set record_reload = true %}
 {% set focus = constant('Foresi\\Ui\\Component\\Style::FOCUS') %}
 {% set back = path('app_activity', {id: activity.id}) %}
